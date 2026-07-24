@@ -1,8 +1,8 @@
-# Avant Social
+# Protofire Social
 
 ## Requirements
 
-To start working with the Avant Social, ensure the following tools are installed:
+To start working with the Protofire Social, ensure the following tools are installed:
 
 - [Node.js](https://nodejs.org/en/download/) (v22 or higher) - the JavaScript runtime used in this project.
 - [pnpm](https://pnpm.io/installation) - the package manager used throughout this repository.
@@ -16,7 +16,7 @@ Simply install using npm: `npm install -g pnpm`
 ### Clone the Repository
 
 ```bash
-git clone git@github.com:avantgardesocial/avantgarde.social.git
+git clone git@github.com:protofire-io/social.git
 ```
 
 ### Install NVM and pnpm
